@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Z3NSTORE</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: #000000;
+            color: #ffffff;
+        }
+        header {
+            padding-top: 20px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid #222;
+            margin-bottom: 20px;
+        }
+        h1 {
+            margin: 0;
+            font-size: 32px;
+            letter-spacing: -0.5px;
+        }
+        .subtitle {
+            color: #8e8e93;
+            font-size: 14px;
+            margin-top: 4px;
+        }
+        .card {
+            background: #1c1c1e;
+            border-radius: 16px;
+            padding: 16px;
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .app-info {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+        .icon {
+            width: 54px;
+            height: 54px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #0a84ff, #5e5ce6);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 20px;
+        }
+        .title {
+            font-size: 17px;
+            font-weight: 600;
+        }
+        .desc {
+            font-size: 13px;
+            color: #8e8e93;
+            margin-top: 2px;
+        }
+        .btn {
+            background: #2c2c2e;
+            color: #0a84ff;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            padding: 8px 16px;
+            border-radius: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Z3NSTORE</h1>
+        <div class="subtitle">Каталог профилей и веб-приложений</div>
+    </header>
+
+    <!-- Карточка 1 -->
+    <div class="card">
+        <div class="app-info">
+            <div class="icon">DNS</div>
+            <div>
+                <div class="title">Z3N DNS</div>
+                <div class="desc">Системный шифрованный DNS</div>
+            </div>
+        </div>
+        <a href="custom-dns.mobileconfig" class="btn">Скачать</a>
+    </div>
+
+    <!-- Карточка 2 -->
+    <div class="card">
+        <div class="app-info">
+            <div class="icon" style="background: linear-gradient(135deg, #30d158, #00c7be);">Z3N</div>
+            <div>
+                <div class="title">Z3N Web</div>
+                <div class="desc">Пример карточки в каталоге</div>
+            </div>
+        </div>
+        <a href="https://example.com" class="btn">Открыть</a>
+    </div>
+
+</body>
+</html>
